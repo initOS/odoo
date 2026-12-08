@@ -24,7 +24,7 @@
                             </setting>
                         </block>
                         <block title="Analytic Account" name="analytic_account">
-                            <setting id="analytic_account_setting" help="Rename the analytic account if it's only linked to one project and the project will be renamed" comapny_dependent="1">
+                            <setting id="analytic_account_setting" help="Rename the analytic account if it's only linked to one project and the project will be renamed" company_dependent="1">
                                 <field name="project_rename_analytic_account"/>
                             </setting>
                         </block>
