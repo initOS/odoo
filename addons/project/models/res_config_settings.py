@@ -9,6 +9,10 @@ class ResConfigSettings(models.TransientModel):
 
     module_hr_timesheet = fields.Boolean(string="Task Logs")
     group_project_stages = fields.Boolean("Project Stages", implied_group="project.group_project_stages")
+    project_rename_analytic_account = fields.Boolean(
+        related="company_id.project_rename_analytic_account",
+        readonly=False,
+    )
 
     def set_values(self):
         # Hide Project Stage Changed mail subtype according to the settings

@@ -5718,3 +5718,27 @@ msgstr ""
 #: code:addons/project/models/project_task.py:0
 msgid "🔒 Private"
 msgstr ""
+
+#. module: project
+#: model_terms:ir.ui.view,arch_db:project.edit_project
+#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
+msgid "Analytic Account"
+
+#. module: project
+#: model:ir.model.fields,field_description:project.field_res_company__project_rename_analytic_account
+#: model:ir.model.fields,field_description:project.field_res_config_settings__project_rename_analytic_account
+msgid "Rename Analytic Account"
+msgstr ""
+
+#. module: project
+#: model:ir.model.fields,help:project.field_res_company__project_rename_analytic_account
+#: model:ir.model.fields,help:project.field_res_config_settings__project_rename_analytic_account
+msgid "Rename Analytic Account when renaming Project"
+msgstr ""
+
+#. module: project
+#: model_terms:ir.ui.view,arch_db:project.res_config_settings_view_form
+msgid ""
+"Rename the analytic account if it's only linked to one project and the "
+"project will be renamed"
+msgstr ""
